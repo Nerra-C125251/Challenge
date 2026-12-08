@@ -108,6 +108,9 @@ img{
     display: flex;
     flex-wrap: wrap;
 }
+.inlinebloc{
+    display: inline-block;
+}
 /*justify-content*/
 .start{
     justify-content: flex-start;
@@ -199,9 +202,10 @@ img{
     border-radius: 10px;
 }
 .btn{
-    background-color: var(--tertiary);
-    color: var(--primary --secondary);
-    padding: 16px 32px;
+    border: 1px black solid;
+    color: black;
+    padding: 8px 16px;
+    border-radius: 10px;
 }
 .radius64{
     border-radius: 64px;

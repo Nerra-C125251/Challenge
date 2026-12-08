@@ -1,0 +1,240 @@
+/*----Lien font----*/
+/*-----------------*/
+/*----ROOT----*/
+:root{
+    --primary: black;
+    --secondary: white;
+    --tertiary: rgb(53, 115, 139);
+}
+/*-----------------*/
+/*----Reset---*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+/*-----------*/
+/*----Parler au balise----*/
+a{
+    text-decoration: none;
+    display: inline-block
+}
+img{
+    width: 200px;
+}
+/*----------------*/
+/*----Stylisation texte----*/
+.gras{
+    font-weight: bold;
+}
+.italique{
+    font-style: italic;
+}
+.textcenter{
+    text-align: center;
+}
+/*Taille de police*/
+.font8{
+    font-size: 8px;
+}
+.font16{
+    font-size: 16px;
+}
+.font32{
+    font-size: 32px;
+}
+.font64{
+    font-size: 64px;
+}
+/*Style de police*/
+/*Couleur de police*/
+.txtcolorBlack{
+    color: black;
+}
+/*------------------------*/
+/*----Différente largeur/longueur----*/
+/*Largeur*/
+.w48{
+    width: 48%;
+}
+.w31{
+    width: 31%;
+}
+.w100{
+    width:100%;
+}
+.w23{
+    width: 23%;
+}
+/*Longueur*/
+.h100vh{
+    height: 100vh;
+}
+.h50vh{
+    height: 50vh;
+}
+/*------------------------*/
+/*----Marge----*/
+/*padding*/
+.padding16{
+    padding: 16px;
+}
+.padding32{
+    padding: 32px;
+}
+.padding64{
+    padding: 64px;
+}
+/*margin-top*/
+.mt-16{
+    margin-top:16px;
+}
+.mt-32{
+    margin-top:32px;
+}
+.mt-64{
+    margin-top:64px
+}
+.mt-100{
+    margin-top: 100px;
+}
+/*Margin*/
+.m-32{
+    margin: 32px;
+}
+/*------------*/
+/*----Flex box(Mise en page)----*/
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+/*justify-content*/
+.start{
+    justify-content: flex-start;
+}
+.end{
+    justify-content: flex-end;
+}
+.between{
+    justify-content: space-between;
+}
+.around{
+    justify-content: space-around;
+}
+
+.evenly{
+    justify-content: space-evenly;
+}
+/*align-items*/
+.align-start{
+    align-items: flex-start;
+}
+.align-end{
+    align-items: flex-end;
+}
+.align-center{
+    align-items: center;
+}
+.align-baseline{
+    align-items: baseline;
+}
+.align-stretch{
+    align-items: stretch;
+}
+/*align-content*/
+.aligncontent-start{
+    align-content: flex-start;
+}
+.aligncontent-end{
+    align-content: flex-end;
+}
+.aligncontent-center{
+    align-content: center;
+}
+.aligncontent-baseline{
+    align-content: baseline;
+}
+.aligncontent-stretch{
+    align-content: stretch;
+}
+/*flex direction*/
+.row{
+    flex-direction: row;
+}
+.rowreverse{
+    flex-direction: row-reverse;
+}
+.column{
+    flex-direction: column;
+}
+.columnreverse{
+    flex-direction: column-reverse;
+}
+/*container*/
+.container{
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+/*Gap*/
+.gap8{
+    gap: 8px;
+}
+.gap16{
+    gap:16px;
+}
+.gap32{
+    gap:32px;
+}
+/*---------------*/
+/*----Bouton/card---*/
+.card{
+    img{
+        width: 100%;
+    }
+    width: 200px;
+    text-align: center;
+    font-size: 20px;
+    border: 1px black solid;
+    border-radius: 10px;
+}
+.btn{
+    background-color: var(--tertiary);
+    color: var(--primary --secondary);
+    padding: 16px 32px;
+}
+.radius64{
+    border-radius: 64px;
+}
+.radius128{
+    border-radius: 128px;
+}
+.bsolid{
+    border: solid 5px black;
+}
+.bdashed{
+    border: dashed 5px black
+}
+.bdotted{
+    border: dotted 5px black
+}
+.bthickdouble{
+    border: thick double 5px black;
+}
+/*-------------------*/
+/*----Background-----*/
+.bgblue{
+    background-color: rgb(161, 224, 255);
+}
+/*-------------------*/
+/*----Média----*/
+@media all and (max-width: 1000px){
+
+}
+@media all and (max-width: 700px){
+
+}
+@media all and (max-width: 450px){
+
+}
+/*-------------*/

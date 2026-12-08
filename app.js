@@ -19,7 +19,7 @@ cards.forEach(card=>{
         //le count augmente de 1
       count++;
       let span=document.getElementById("counter-card")
-      let resultat=span.innerHTML(count)
+      let resultat=span.innerHTML=count;
     }
   });
 });

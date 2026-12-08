@@ -226,6 +226,9 @@ img{
 .bgblue{
     background-color: rgb(161, 224, 255);
 }
+.bgblue2{
+    background-color: rgb(60, 114, 142);
+}
 /*-------------------*/
 /*----Média----*/
 @media all and (max-width: 1000px){

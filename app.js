@@ -18,7 +18,8 @@ cards.forEach(card=>{
       card.classList.add("bgblue");
         //le count augmente de 1
       count++;
-      let span=document.querySelector("span")
+      let span=document.getElementById("counter-card")
+      span.innerHTML(count)
     }
   });
 });

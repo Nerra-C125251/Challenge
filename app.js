@@ -70,10 +70,13 @@ let reponses = [
 
 //récupérer la balise bouton avec l'id envoyerBtn
 let bouton = document.querySelector(".btn")
+//récupérer la question de l'input
 let inputQuestion = document.getElementById("questionInput");
-
+//On met un micro sur le bouton pour entendre quand ça click
 bouton.addEventListener("click", (e) => {
+  //on récupére la variable aléatoire qui va nous permettre de rendre les réponse aléatoire
   let Aleatoire2 = Math.floor(Math.random() * reponses.length);
+  //on fait la variable réponse aléatoire
   let reponseAleatoire = reponses[Aleatoire2];
   let p = document.getElementById("reponseBot")
   p.innerHTML = `${reponseAleatoire}`;

@@ -13,6 +13,7 @@ cards.forEach(card => {
 
     // Retire la sélection des autres cartes
     cards.forEach(card => card.classList.remove("bgblue"));
+
     //si il n'est pas selectionné
     if (!Selected) {
       //alors on ajoute bgblue

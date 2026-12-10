@@ -12,7 +12,8 @@ cards.forEach(card => {
     let Selected = card.classList.contains("bgblue");
 
     // Retire la sélection des autres cartes
-    cards.forEach(card => card.classList.remove("bgblue"));
+    cards.forEach(card => {
+      card.classList.remove("bgblue")});
 
     //si il n'est pas selectionné
     if (!Selected) {
@@ -21,7 +22,7 @@ cards.forEach(card => {
       //le count augmente de 1
       count++;
       let span = document.getElementById("counter-card")
-      let resultat = span.innerHTML = count;
+      span.innerHTML = count;
     }
   });
 });
